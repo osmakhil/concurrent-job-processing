@@ -1,0 +1,19 @@
+# Build output
+concurrent_jobs
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Personal study notes (not part of the project)
+*.pdf
+FINAL_NOTES.md
+INTERVIEW_REVISION.md
+CONCURRENT_ENGINE_NOTES.md
+DBMS_QUERY_ENGINE_NOTES.md
+interview/
+
+# Upstream assignment template
+lld-camp-week3-assignment/
+solution_self/
